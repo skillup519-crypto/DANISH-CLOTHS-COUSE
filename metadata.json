@@ -1,0 +1,6 @@
+{
+  "name": "DANISH CLOTHS HOUSE",
+  "description": "Curated Indian ladies' suit boutique in Azmi Market offering bridal velvet, Banarasi silk, Pakistani lawn, georgette, cotton, and Chanderi collections with direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

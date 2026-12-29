@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #6D1B2B;
+  --color-maroon-deep: #4A101B;
+  --color-maroon-soft: #8A293B;
+  --color-gold: #D4AF37;
+  --color-gold-dark: #866814;
+  --color-cream: #FFFDF9;
+  --color-ivory: #F7F1E7;
+  --color-border-warm: #E6DBD0;
+  --color-ink: #1F1718;
+  --color-muted: #665658;
+  --color-whatsapp: #1FA855;
+  --color-whatsapp-hover: #178A44;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFFDF9;
+    color: #1F1718;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background-color: #FFFDF9;
+    color: #1F1718;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
